@@ -15,7 +15,7 @@
     "**/tests/**/fixtures/**",
     "**/src/test/resources/**"
   ],
-  "minimumReleaseAge": "7 days",
+  "minimumReleaseAge": "14 days",
   "internalChecksFilter": "strict",
   "osvVulnerabilityAlerts": true,
   "vulnerabilityAlerts": {
